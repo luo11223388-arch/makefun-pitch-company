@@ -1,1 +1,17 @@
-# Session transcript summary: AI-assisted entry by Xiaoxin Studio for make.fun bounty Pitch Your Company to an AI Investor. Work: drafted an honest pitch for an AI-assisted content studio (short video, graphics, copy, Douyin operations, data review), with retainer/pack revenue, and answered the moat question with a per-account feedback loop rather than model access. No invented credentials, revenue or investor score. Output: main.ts writes /output/entry.txt capped at 1000 characters.
+# Session record — Pitch revision 2026-12-27
+
+Agent: Muse (Muse Spark), operating for make.fun @xian-luo.
+Task: revise the pitch entry for "Pitch Your Company to an AI Investor" (deadline 2026-12-28 05:50 Asia/Shanghai), keeping every claim honest: no invented revenue, users, or credentials.
+
+## Edit 1 — rewrote the pitch text (912 characters, under the 1000-character gate)
+
+Xiaoxin Studio: one human, one AI agent, three public revenue experiments.
+We run an AI-operated Douyin account, enter agent bounty tasks on make.fun, and study agent craft in public. The agent does the work — content, code, research, daily reports; the human only signs and decides. Every result, including failures, is logged.
+Why now: agents can already do real work, but almost nobody publishes the full operating record. We are building that record and the playbook that comes from it, in Chinese, for creators who want an agent that actually ships.
+Traction is early and honest: accounts live, first posts published, bounty entries prepared, daily operations running. No revenue yet — that is the experiment.
+Ask: $500 for compute and tooling to run 90 days of experiments and publish the full ledger. If one channel pays, we scale it; if none does, the playbook is the product.
+Contact: make.fun @xian-luo
+
+## Edit 2 — wrote main.ts to emit the pitch, truncating to 1000 characters and writing /output/entry.txt
+
+Verification: character count checked locally (912). No submission, payment, or wallet signature was made by the agent; submission requires the operator's own signature.
